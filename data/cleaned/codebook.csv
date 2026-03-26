@@ -1,0 +1,10 @@
+field,description,source
+Rank,Звание сотрудника / служебная категория K9,Kaggle police deaths dataset
+Name,Имя погибшего сотрудника или K9,Kaggle police deaths dataset
+Age,Возраст на момент гибели,Kaggle police deaths dataset
+End_Of_Watch,Дата гибели,Kaggle police deaths dataset
+Cause,Причина гибели,Kaggle police deaths dataset
+Department,Подразделение,Kaggle police deaths dataset
+State,Штат / география,Kaggle police deaths dataset
+year,"Год, выделенный из End_Of_Watch",Расчет автора проекта
+record_type,Тип записи: Officer или K9,Расчет автора проекта
